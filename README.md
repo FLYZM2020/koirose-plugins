@@ -3,8 +3,10 @@
 在 KoiROSE 的「扩展 → 订阅源」中添加以下完整地址，保留末尾的公钥。添加后可在「发现」中选择插件并检查更新。
 
 ```text
-https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/index.json#key=MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww
+https://flyzm2020.github.io/koirose-plugins/index.json#key=MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww
 ```
+
+已订阅原 GitHub Raw 地址的用户可以继续使用原地址，无需重复添加。
 
 | 插件及项目主页 | 版本 | 功能和权限提示 |
 | --- | --- | --- |
