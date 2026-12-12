@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-12T22:47:58.824673Z",
+  "updatedAt": "2026-12-12T23:00:48.479059Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -371,6 +371,26 @@
           "platforms": null,
           "publishedAt": "2026-12-12T22:47:58.826924Z",
           "changelog": "新增自定义字体、字重、文字对齐、分行配色、背景颜色、透明度和圆角设置，可隐藏歌名。"
+        },
+        {
+          "version": "1.1.0",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.floating-lyrics-1.1.0.rosex",
+          "sha256": "68ef81ff09dd888def7c3bc41d3289e8dd545be97e7f48f81f31a71374659e89",
+          "size": 188479,
+          "permissions": [
+            "media.read",
+            "ui.decorate",
+            "wire.read",
+            "net"
+          ],
+          "netHosts": [
+            "lrclib.net"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-12T23:00:48.479059Z",
+          "changelog": "新增播放进度自动校准、双语歌词、文字描边和阴影、位置锁定与点击穿透、键盘避让和纯音乐识别。"
         }
       ]
     }
