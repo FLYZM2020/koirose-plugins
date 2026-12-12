@@ -22,6 +22,7 @@ https://flyzm2020.github.io/koirose-plugins/index.json#key=MiNDFmf_yrAH0h5Gy8982
 | 插件 | 版本 | 功能和权限提示 |
 | --- | --- | --- |
 | [Hajimi 点歌台](https://github.com/FLYZM2020/koirose-hajimi) | 1.4.2 | 网易云音乐、QQ 音乐和哔哩哔哩点播。与原点歌台共用 ID，不能并存。 |
+| [悬浮歌词](./packages/community.floating-lyrics-1.0.0.rosex) | 1.0.0 | 客户端内显示同步歌词，拖动调整位置，轻点切换下一句预览。需要读取媒体、原始协议帧和显示浮层。LRCLIB 在线匹配默认关闭，开启后会发送歌名和歌手。 |
 | [进房自动点赞](https://github.com/FLYZM2020/koirose-profile-auto-like) | 1.1.3 | 从当前房间菜单按昵称或 UID 搜索并多选，进入指定房间时逐个点赞。默认关闭。需要读取房间、读写协议帧，成员为空时用 `wire.read` 读取刷新结果。 |
 | [消息收藏夹](./packages/community.message-bookmarks-1.0.2.rosex) | 1.0.2 | 长按或右键消息收藏，在侧栏搜索、分类和复制。按账号保存在本机，需要读取消息、用户资料和写入剪贴板。 |
 | [重复消息折叠](https://github.com/FLYZM2020/koirose-repeat-message-fold) | 1.2.0 | 读取消息并调整显示，按条数与时间间隔折叠重复正文。 |

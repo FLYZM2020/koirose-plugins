@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-12T22:31:39.742413Z",
+  "updatedAt": "2026-12-12T22:42:15.457077Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -322,6 +322,35 @@
           "platforms": null,
           "publishedAt": "2026-12-12T22:31:39.742681Z",
           "changelog": "从消息菜单收藏文字，在侧栏搜索和分类。支持表格、粗体、横向查看宽表和复制原文。"
+        }
+      ]
+    },
+    {
+      "id": "community.floating-lyrics",
+      "name": "悬浮歌词",
+      "author": "",
+      "description": "跟随房间音乐显示同步歌词。拖动调整位置，轻点切换单双行。",
+      "icon": "music_note",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.floating-lyrics-1.0.0.rosex",
+          "sha256": "48e6200cf8025cb33f75fcf405d1c655f3115d176598e1af74b3d316bf11ce0e",
+          "size": 181877,
+          "permissions": [
+            "media.read",
+            "ui.decorate",
+            "wire.read",
+            "net"
+          ],
+          "netHosts": [
+            "lrclib.net"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-12T22:42:15.459718Z",
+          "changelog": "在客户端内同步显示房间歌词，拖动调整位置，轻点切换下一句预览。支持调整字号和歌词提前量，LRCLIB 在线匹配默认关闭。"
         }
       ]
     }
