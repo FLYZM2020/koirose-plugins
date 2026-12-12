@@ -1,12 +1,23 @@
 # FLYZM2020 的 KoiROSE 插件
 
-在 KoiROSE 的「扩展 → 订阅源」中添加以下完整地址，保留末尾的公钥。添加后可在「发现」中选择插件并检查更新。
+复制下方短地址，在 KoiROSE 的「扩展 → 订阅源」中添加。短地址未预先指定公钥，客户端兼容性尚未验证。
+
+```text
+https://flyzm2020.github.io/koirose-plugins/index.json
+```
+
+<details>
+<summary>首次订阅需要固定公钥，或短地址添加失败？展开复制完整链接</summary>
+
+使用 SDK 推荐的完整链接，客户端可在首次订阅时固定公钥并校验签名。
 
 ```text
 https://flyzm2020.github.io/koirose-plugins/index.json#key=MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww
 ```
 
-已订阅原 GitHub Raw 地址的用户可以继续使用原地址，无需重复添加。
+</details>
+
+已订阅的用户无需重新添加。
 
 | 插件及项目主页 | 版本 | 功能和权限提示 |
 | --- | --- | --- |
