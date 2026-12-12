@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-12T22:42:15.457077Z",
+  "updatedAt": "2026-12-12T22:47:58.824673Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -351,6 +351,26 @@
           "platforms": null,
           "publishedAt": "2026-12-12T22:42:15.459718Z",
           "changelog": "在客户端内同步显示房间歌词，拖动调整位置，轻点切换下一句预览。支持调整字号和歌词提前量，LRCLIB 在线匹配默认关闭。"
+        },
+        {
+          "version": "1.0.1",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.floating-lyrics-1.0.1.rosex",
+          "sha256": "b4ae6584219a4cf445c0bb8c02b00ddd86711dacba483d6249ec6a2e6871a764",
+          "size": 183953,
+          "permissions": [
+            "media.read",
+            "ui.decorate",
+            "wire.read",
+            "net"
+          ],
+          "netHosts": [
+            "lrclib.net"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-12T22:47:58.826924Z",
+          "changelog": "新增自定义字体、字重、文字对齐、分行配色、背景颜色、透明度和圆角设置，可隐藏歌名。"
         }
       ]
     }
