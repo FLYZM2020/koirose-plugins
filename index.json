@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-13T09:19:26.829978Z",
+  "updatedAt": "2026-12-13T17:50:28.582008Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -271,6 +271,23 @@
           "platforms": null,
           "publishedAt": "2026-12-12T22:31:39.694120Z",
           "changelog": "从当前房间菜单选择点赞对象。支持按昵称和 UID 搜索、跨页多选及整页滚动。"
+        },
+        {
+          "version": "1.1.4",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.profile-auto-like-1.1.4.rosex",
+          "sha256": "80f295e6340ea0f85626b8ae6e2e0762a3ac8f16095c307ecde90ba32df0cf45",
+          "size": 181362,
+          "permissions": [
+            "room.read",
+            "wire.read",
+            "wire.write"
+          ],
+          "netHosts": [],
+          "platforms": null,
+          "publishedAt": "2026-12-13T17:50:28.582008Z",
+          "changelog": "修复成员名单延迟或分批返回时漏人的问题，支持自动重试和手动刷新。取消分页，支持连续滑动，搜索和刷新时保留勾选。"
         }
       ]
     },
