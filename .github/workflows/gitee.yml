@@ -1,0 +1,41 @@
+name: Publish Gitee mirror
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-gitee
+  cancel-in-progress: false
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main' && github.repository == 'FLYZM2020/koirose-plugins'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: main
+      - name: Verify signed feeds and prepare one commit
+        run: |
+          set -eu
+          /usr/bin/python3 -c 'import cryptography' || sudo apt-get install -y python3-cryptography
+          git clone --depth 1 --branch master https://gitee.com/FLYZM/koi-rose-plugins.git "$RUNNER_TEMP/mirror"
+          /usr/bin/python3 tools/mirror.py --stage "$RUNNER_TEMP/mirror"
+          cd "$RUNNER_TEMP/mirror"
+          git add README.md README.en.md .gitattributes index.json index.json.sig packages
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=FLYZM2020 -c user.email=150122772+FLYZM2020@users.noreply.github.com commit -m "同步 KoiROSE 订阅源 $GITHUB_SHA"
+          echo "PUBLISH=yes" >> "$GITHUB_ENV"
+      - name: Push verified mirror
+        if: env.PUBLISH == 'yes'
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -eu
+          test -n "$GITEE_TOKEN" || { echo "::error::Missing repository secret GITEE_TOKEN"; exit 1; }
+          cd "$RUNNER_TEMP/mirror"
+          git -c credential.helper= -c 'credential.helper=!f() { if [ "$1" = get ]; then printf "username=FLYZM\npassword=%s\n" "$GITEE_TOKEN"; fi; }; f' push origin HEAD:master
