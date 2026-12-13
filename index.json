@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-13T03:58:18.409249Z",
+  "updatedAt": "2026-12-13T09:19:26.829978Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -391,6 +391,26 @@
           "platforms": null,
           "publishedAt": "2026-12-12T23:00:48.479059Z",
           "changelog": "新增播放进度自动校准、双语歌词、文字描边和阴影、位置锁定与点击穿透、键盘避让和纯音乐识别。"
+        },
+        {
+          "version": "1.1.1",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.floating-lyrics-1.1.1.rosex",
+          "sha256": "a4fdc8bbb9d60233d63678633f2d6df515a6d10aae73b3d0247f990bb5d033d0",
+          "size": 188546,
+          "permissions": [
+            "media.read",
+            "ui.decorate",
+            "wire.read",
+            "net"
+          ],
+          "netHosts": [
+            "lrclib.net"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-13T09:19:26.829978Z",
+          "changelog": "修复歌词中的单引号显示为 &#039; 等 HTML 实体的问题。原文、译文和下一句预览统一显示弯单引号 ’。"
         }
       ]
     }
