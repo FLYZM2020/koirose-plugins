@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-13T17:59:12.851215Z",
+  "updatedAt": "2026-12-13T18:13:17.869188Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -228,6 +228,57 @@
           "platforms": null,
           "publishedAt": "2026-12-12T21:51:50.879180Z",
           "changelog": "Hajimi 点歌台沿用原点歌台的插件 ID，保留 1.4.2 版功能。"
+        },
+        {
+          "version": "1.4.3",
+          "channel": "stable",
+          "api": "^1.0.0",
+          "url": "https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/Hajimi-1.4.3.rosex",
+          "sha256": "83da9e34cd031099c4cd4b13a470929e0db470e9cf95cc7727005d66ead8b188",
+          "size": 393581,
+          "permissions": [
+            "room.read",
+            "user.read",
+            "media.read",
+            "media.request",
+            "media.control",
+            "message.send",
+            "message.intercept",
+            "net",
+            "clipboard.read",
+            "ui.decorate"
+          ],
+          "netHosts": [
+            "music.163.com",
+            "*.music.126.net",
+            "163cn.tv",
+            "api.bilibili.com",
+            "passport.bilibili.com",
+            "api.live.bilibili.com",
+            "*.bilibili.com",
+            "b23.tv",
+            "*.bilivideo.com",
+            "*.bilivideo.cn",
+            "*.hdslb.com",
+            "*.akamaized.net",
+            "1309510434-1fsutl4dzp.ap-hongkong.tencentscf.com",
+            "1309510434-0wsqedndx7.ap-guangzhou.tencentscf.com",
+            "listen.moe",
+            "vocaloid.radioca.st",
+            "u.y.qq.com",
+            "u6.y.qq.com",
+            "c.y.qq.com",
+            "y.qq.com",
+            "y.gtimg.cn",
+            "qpic.y.qq.com",
+            "p.qpic.cn",
+            "ssl.ptlogin2.qq.com",
+            "ssl.ptlogin2.graph.qq.com",
+            "graph.qq.com"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-13T18:13:17.869188Z",
+          "changelog": "同步 Hajimi 点歌台仓库的 1.4.3 安装包，沿用原插件 ID 和权限。"
         }
       ]
     },
@@ -305,6 +356,23 @@
           "platforms": null,
           "publishedAt": "2026-12-13T17:59:12.851215Z",
           "changelog": "修复手机端刷新后成员名单无法上下滑动的问题。成员区独立滚动，保留搜索、多选和刷新功能。"
+        },
+        {
+          "version": "1.1.6",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/community.profile-auto-like-1.1.6.rosex",
+          "sha256": "e3846343a7de3ee812aeb7a7002551b72e562106a8c068773c6bed70ae24a447",
+          "size": 182014,
+          "permissions": [
+            "room.read",
+            "wire.read",
+            "wire.write"
+          ],
+          "netHosts": [],
+          "platforms": null,
+          "publishedAt": "2026-12-13T18:13:17.869188Z",
+          "changelog": "修复选择成员后名单可能未保存的问题。保存时先写入并核对，失败时保留勾选，成功后提示启用状态或生效条件。"
         }
       ]
     },
