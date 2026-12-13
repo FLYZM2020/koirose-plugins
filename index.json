@@ -2,19 +2,19 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-12T23:00:48.479059Z",
+  "updatedAt": "2026-12-13T03:58:18.409249Z",
   "extensions": [
     {
       "id": "imw.media-station",
       "name": "Hajimi 点歌台",
       "author": "铭（原作）· 客户端移植",
-      "description": "接管“点播影音”：网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。",
+      "description": "替换原有点歌台，接管“点播影音”。支持网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。使用本插件仍需会员权限，适合已有会员、希望登录个人音乐账号并获取自己歌单的用户。",
       "icon": "music_note",
       "homepage": "https://github.com/jingming295/IIROSE-MEDIA-WEB",
       "locales": {
         "zh_TW": {
           "点歌台": "Hajimi 點歌台",
-          "接管“点播影音”：网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。": "接管「點播影音」：網易雲、嗶哩嗶哩與 QQ 音樂搜尋、歌單、收藏與批次點播。",
+          "替换原有点歌台，接管“点播影音”。支持网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。使用本插件仍需会员权限，适合已有会员、希望登录个人音乐账号并获取自己歌单的用户。": "取代原有點歌台，接管「點播影音」。支援網易雲、嗶哩嗶哩與 QQ 音樂搜尋、歌單、收藏與批次點播。使用本外掛仍需會員權限，適合已有會員資格、希望登入個人音樂帳號並取得自己歌單的使用者。",
           "QQ 音乐": "QQ 音樂",
           "首选音质": "首選音質",
           "无损 FLAC": "無損 FLAC",
@@ -96,7 +96,7 @@
         },
         "en_US": {
           "点歌台": "Hajimi Media Station",
-          "接管“点播影音”：网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。": "Replaces Request Media with NetEase Cloud Music, Bilibili & QQ Music search, playlists, favorites, and batch requests.",
+          "替换原有点歌台，接管“点播影音”。支持网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。使用本插件仍需会员权限，适合已有会员、希望登录个人音乐账号并获取自己歌单的用户。": "Replaces the original Media Station and takes over “Request Media”. Supports search, playlists, favorites and batch requests on NetEase Cloud Music, Bilibili and QQ Music. Membership is still required. This plugin is for existing members who want to sign in to their music accounts and load their own playlists.",
           "QQ 音乐": "QQ Music",
           "首选音质": "Preferred Quality",
           "无损 FLAC": "Lossless FLAC",
