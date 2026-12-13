@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-13T17:50:28.582008Z",
+  "updatedAt": "2026-12-13T17:59:12.851215Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -288,6 +288,23 @@
           "platforms": null,
           "publishedAt": "2026-12-13T17:50:28.582008Z",
           "changelog": "修复成员名单延迟或分批返回时漏人的问题，支持自动重试和手动刷新。取消分页，支持连续滑动，搜索和刷新时保留勾选。"
+        },
+        {
+          "version": "1.1.5",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.profile-auto-like-1.1.5.rosex",
+          "sha256": "ed0334b7523f0138d6dba5af5676075661fa9a078f311269721cc68471ffc1f3",
+          "size": 181398,
+          "permissions": [
+            "room.read",
+            "wire.read",
+            "wire.write"
+          ],
+          "netHosts": [],
+          "platforms": null,
+          "publishedAt": "2026-12-13T17:59:12.851215Z",
+          "changelog": "修复手机端刷新后成员名单无法上下滑动的问题。成员区独立滚动，保留搜索、多选和刷新功能。"
         }
       ]
     },
