@@ -1,3 +1,6 @@
 index.json -text
 index.json.sig -text
 *.rosex binary
+
+.gitee/index.json -text
+.gitee/index.json.sig -text
