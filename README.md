@@ -31,7 +31,7 @@ https://flyzm2020.github.io/koirose-plugins/index.json#key=MiNDFmf_yrAH0h5Gy8982
 
 | 插件 | 版本 | 功能与使用条件 |
 | --- | --- | --- |
-| [Hajimi 点歌台](./packages/Hajimi-1.4.7.rosex) | 1.4.7 | 替换原有点歌台，接管“点播影音”。支持网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。使用本插件仍需会员权限，适合已有会员、希望登录个人音乐账号并获取自己歌单的用户。 |
+| [Hajimi 点歌台](./packages/Hajimi-1.4.8.rosex) | 1.4.8 | 替换原有点歌台，接管“点播影音”。支持网易云、哔哩哔哩与 QQ 音乐搜索、歌单、收藏与批量点播。使用本插件仍需会员权限，适合已有会员、希望登录个人音乐账号并获取自己歌单的用户。 |
 | [悬浮歌词](./packages/community.floating-lyrics-1.1.1.rosex) | 1.1.1 | 显示双语歌词，支持自动校准、调整字体和配色、锁定位置、点击穿透与键盘避让。 |
 | [进房自动点赞](./packages/community.profile-auto-like-1.1.8.rosex) | 1.1.8 | 名单可连续滑动，支持刷新、按昵称或 UID 搜索和多选，进入指定房间后依次点赞。默认关闭。 |
 | [消息收藏夹](./packages/community.message-bookmarks-1.0.2.rosex) | 1.0.2 | 长按或右键收藏消息，在侧栏搜索、分类和复制。收藏按账号保存在本机。 |
