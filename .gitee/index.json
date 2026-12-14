@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-14T02:05:01.253808Z",
+  "updatedAt": "2026-12-14T02:13:31.431419Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -381,6 +381,57 @@
           "platforms": null,
           "publishedAt": "2026-12-14T02:05:01.253808Z",
           "changelog": "批量点播时，3 秒内未获取到直链会提示歌名并跳过，迟到的链接不会补点。QQ 音乐仅返回试听片段或没有可用链接时继续下一首。"
+        },
+        {
+          "version": "1.4.6",
+          "channel": "stable",
+          "api": "^1.0.0",
+          "url": "https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/Hajimi-1.4.6.rosex",
+          "sha256": "65e01c2057583081c03b5bb6c949fe18f91a2302698b85ef9ff221287c891f12",
+          "size": 401361,
+          "permissions": [
+            "room.read",
+            "user.read",
+            "media.read",
+            "media.request",
+            "media.control",
+            "message.send",
+            "message.intercept",
+            "net",
+            "clipboard.read",
+            "ui.decorate"
+          ],
+          "netHosts": [
+            "music.163.com",
+            "*.music.126.net",
+            "163cn.tv",
+            "api.bilibili.com",
+            "passport.bilibili.com",
+            "api.live.bilibili.com",
+            "*.bilibili.com",
+            "b23.tv",
+            "*.bilivideo.com",
+            "*.bilivideo.cn",
+            "*.hdslb.com",
+            "*.akamaized.net",
+            "1309510434-1fsutl4dzp.ap-hongkong.tencentscf.com",
+            "1309510434-0wsqedndx7.ap-guangzhou.tencentscf.com",
+            "listen.moe",
+            "vocaloid.radioca.st",
+            "u.y.qq.com",
+            "u6.y.qq.com",
+            "c.y.qq.com",
+            "y.qq.com",
+            "y.gtimg.cn",
+            "qpic.y.qq.com",
+            "p.qpic.cn",
+            "ssl.ptlogin2.qq.com",
+            "ssl.ptlogin2.graph.qq.com",
+            "graph.qq.com"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-14T02:13:31.431419Z",
+          "changelog": "新增 QQ 音乐 MV 搜索和点播。音频不可用时尝试关联 MV，批量点播时音频和 MV 各有 3 秒获取链接，明确失败时立即切换。"
         }
       ]
     },
@@ -475,6 +526,23 @@
           "platforms": null,
           "publishedAt": "2026-12-13T18:13:17.869188Z",
           "changelog": "修复选择成员后名单可能未保存的问题。保存时先写入并核对，失败时保留勾选，成功后提示启用状态或生效条件。"
+        },
+        {
+          "version": "1.1.7",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/community.profile-auto-like-1.1.7.rosex",
+          "sha256": "9879a86251afd69f570b448f3a7f38288164740e323a52ef284353abd52b1bd9",
+          "size": 182423,
+          "permissions": [
+            "room.read",
+            "wire.read",
+            "wire.write"
+          ],
+          "netHosts": [],
+          "platforms": null,
+          "publishedAt": "2026-12-14T02:13:31.431419Z",
+          "changelog": "改用文本保存点赞名单，兼容旧名单。写入后重试核对，保存失败时保留选择。设置页刷新失败时单独记录。"
         }
       ]
     },
