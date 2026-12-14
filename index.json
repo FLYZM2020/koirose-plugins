@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-13T18:23:51.707884Z",
+  "updatedAt": "2026-12-14T02:05:01.253808Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -330,6 +330,57 @@
           "platforms": null,
           "publishedAt": "2026-12-13T18:23:51.707884Z",
           "changelog": "调整 QQ 音乐播放链接获取逻辑，支持 GetEVkey、单曲 MID 请求和 mediaMid 回退。"
+        },
+        {
+          "version": "1.4.5",
+          "channel": "stable",
+          "api": "^1.0.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/Hajimi-1.4.5.rosex",
+          "sha256": "5d6080f9b2361a4792298d7b4b524dccdf8e3a8ecd289b7f20c9b8a4e4f39ad5",
+          "size": 395580,
+          "permissions": [
+            "room.read",
+            "user.read",
+            "media.read",
+            "media.request",
+            "media.control",
+            "message.send",
+            "message.intercept",
+            "net",
+            "clipboard.read",
+            "ui.decorate"
+          ],
+          "netHosts": [
+            "music.163.com",
+            "*.music.126.net",
+            "163cn.tv",
+            "api.bilibili.com",
+            "passport.bilibili.com",
+            "api.live.bilibili.com",
+            "*.bilibili.com",
+            "b23.tv",
+            "*.bilivideo.com",
+            "*.bilivideo.cn",
+            "*.hdslb.com",
+            "*.akamaized.net",
+            "1309510434-1fsutl4dzp.ap-hongkong.tencentscf.com",
+            "1309510434-0wsqedndx7.ap-guangzhou.tencentscf.com",
+            "listen.moe",
+            "vocaloid.radioca.st",
+            "u.y.qq.com",
+            "u6.y.qq.com",
+            "c.y.qq.com",
+            "y.qq.com",
+            "y.gtimg.cn",
+            "qpic.y.qq.com",
+            "p.qpic.cn",
+            "ssl.ptlogin2.qq.com",
+            "ssl.ptlogin2.graph.qq.com",
+            "graph.qq.com"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-14T02:05:01.253808Z",
+          "changelog": "批量点播时，3 秒内未获取到直链会提示歌名并跳过，迟到的链接不会补点。QQ 音乐仅返回试听片段或没有可用链接时继续下一首。"
         }
       ]
     },
