@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-14T02:26:04.974712Z",
+  "updatedAt": "2026-12-14T02:37:52.303482Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -432,6 +432,57 @@
           "platforms": null,
           "publishedAt": "2026-12-14T02:13:31.431419Z",
           "changelog": "新增 QQ 音乐 MV 搜索和点播。音频不可用时尝试关联 MV，批量点播时音频和 MV 各有 3 秒获取链接，明确失败时立即切换。"
+        },
+        {
+          "version": "1.4.7",
+          "channel": "stable",
+          "api": "^1.0.0",
+          "url": "https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/Hajimi-1.4.7.rosex",
+          "sha256": "44c9ba2de34689088378c40bc2dd449951635621da0b8c5d6e439d902d41c72b",
+          "size": 402242,
+          "permissions": [
+            "room.read",
+            "user.read",
+            "media.read",
+            "media.request",
+            "media.control",
+            "message.send",
+            "message.intercept",
+            "net",
+            "clipboard.read",
+            "ui.decorate"
+          ],
+          "netHosts": [
+            "music.163.com",
+            "*.music.126.net",
+            "163cn.tv",
+            "api.bilibili.com",
+            "passport.bilibili.com",
+            "api.live.bilibili.com",
+            "*.bilibili.com",
+            "b23.tv",
+            "*.bilivideo.com",
+            "*.bilivideo.cn",
+            "*.hdslb.com",
+            "*.akamaized.net",
+            "1309510434-1fsutl4dzp.ap-hongkong.tencentscf.com",
+            "1309510434-0wsqedndx7.ap-guangzhou.tencentscf.com",
+            "listen.moe",
+            "vocaloid.radioca.st",
+            "u.y.qq.com",
+            "u6.y.qq.com",
+            "c.y.qq.com",
+            "y.qq.com",
+            "y.gtimg.cn",
+            "qpic.y.qq.com",
+            "p.qpic.cn",
+            "ssl.ptlogin2.qq.com",
+            "ssl.ptlogin2.graph.qq.com",
+            "graph.qq.com"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-14T02:37:52.303482Z",
+          "changelog": "改善 QQ 音乐 MV 在安卓端的播放兼容性。改用 HTTPS，优先选择 H.264 视频，关闭杜比格式请求。"
         }
       ]
     },
