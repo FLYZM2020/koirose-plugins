@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-14T02:51:59.375583Z",
+  "updatedAt": "2026-12-20T05:54:00.000000Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -536,6 +536,63 @@
           "platforms": null,
           "publishedAt": "2026-12-14T02:51:59.375583Z",
           "changelog": "安卓单曲和歌单转 QQ 音乐 MV 时默认使用音乐播放器，可在设置中关闭。新增两个腾讯音乐播放域名以检查文件头，找不到音轨时尝试其他地址。直接搜索 MV 仍播放视频。"
+        },
+        {
+          "version": "1.4.9",
+          "channel": "stable",
+          "api": "^1.0.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/Hajimi-1.4.9.rosex",
+          "sha256": "912c2cbdcce58e3fce6803856c9b6c469cc807bdacd8df182037cf550f8b6f04",
+          "size": 408734,
+          "permissions": [
+            "room.read",
+            "user.read",
+            "media.read",
+            "media.request",
+            "media.control",
+            "message.send",
+            "message.intercept",
+            "net",
+            "clipboard.read",
+            "ui.decorate"
+          ],
+          "netHosts": [
+            "music.163.com",
+            "*.music.126.net",
+            "163cn.tv",
+            "api.bilibili.com",
+            "passport.bilibili.com",
+            "api.live.bilibili.com",
+            "*.bilibili.com",
+            "b23.tv",
+            "*.bilivideo.com",
+            "*.bilivideo.cn",
+            "*.hdslb.com",
+            "*.akamaized.net",
+            "1309510434-1fsutl4dzp.ap-hongkong.tencentscf.com",
+            "1309510434-0wsqedndx7.ap-guangzhou.tencentscf.com",
+            "listen.moe",
+            "vocaloid.radioca.st",
+            "*.stream.tencentmusic.com",
+            "*.stream.qqmusic.qq.com",
+            "*.qqmusic.qq.com",
+            "*.tc.qq.com",
+            "u.y.qq.com",
+            "u6.y.qq.com",
+            "c.y.qq.com",
+            "c6.y.qq.com",
+            "i.y.qq.com",
+            "y.qq.com",
+            "y.gtimg.cn",
+            "qpic.y.qq.com",
+            "p.qpic.cn",
+            "ssl.ptlogin2.qq.com",
+            "ssl.ptlogin2.graph.qq.com",
+            "graph.qq.com"
+          ],
+          "platforms": null,
+          "publishedAt": "2026-12-20T05:54:00.000000Z",
+          "changelog": "优化 QQ 音乐 vkey 试听穿透与超时预算，支持大 moov/尾部 moov 及 64 位扩展盒的 MV 音轨校验，扩展腾讯音乐 CDN 校验与全量单曲音频头校验，并补全 QQ 音乐 MV、数字 songid 与 c6.y.qq.com 分享短链识别。"
         }
       ]
     },
@@ -808,5 +865,5 @@
       ]
     }
   ],
-  "publicKey": "ed25519:MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww"
+  "publicKey": "ed25519:-pQRMZHJJoJb2DpxxZgjeYfXpKNpfxxVUD0IpzGqUA4"
 }

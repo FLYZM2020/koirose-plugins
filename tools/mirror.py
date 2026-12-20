@@ -9,7 +9,8 @@ from pathlib import Path
 
 from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey, Ed25519PublicKey
 
-KEY = 'MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww'
+KEY = '-pQRMZHJJoJb2DpxxZgjeYfXpKNpfxxVUD0IpzGqUA4'
+PREVIOUS_KEYS = ('MiNDFmf_yrAH0h5Gy8982695-v2BIMb3OrUl3slW3ww',)
 SOURCE = 'https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/'
 DEST = 'https://gitee.com/FLYZM/koi-rose-plugins/raw/master/packages/'
 
@@ -18,13 +19,17 @@ def decode(text):
     return base64.urlsafe_b64decode(text.strip() + '==')
 
 
-def read_signed(folder):
+def read_signed(folder, allow_previous=False):
     data = (folder / 'index.json').read_bytes()
-    public.verify(decode((folder / 'index.json.sig').read_text()), data)
+    sig = decode((folder / 'index.json.sig').read_text())
     feed = json.loads(data)
-    if feed['publicKey'] != 'ed25519:' + KEY:
-        raise ValueError('Unrecognized feed key')
-    return feed
+    allowed = (KEY, *PREVIOUS_KEYS) if allow_previous else (KEY,)
+    pub_text = feed.get('publicKey')
+    for candidate in allowed:
+        if pub_text == 'ed25519:' + candidate:
+            Ed25519PublicKey.from_public_bytes(decode(candidate)).verify(sig, data)
+            return feed
+    raise ValueError('Unrecognized feed key')
 
 
 parser = argparse.ArgumentParser()
@@ -61,7 +66,7 @@ if args.stage:
     dst = args.stage.resolve()
     if not (dst / '.git').is_dir() or dst == Path.cwd():
         raise ValueError('Expected a separate checkout')
-    previous = read_signed(dst)
+    previous = read_signed(dst, allow_previous=True)
     if previous['updatedAt'] > feed['updatedAt']:
         raise ValueError('Refusing to roll back a newer feed')
     for path in [dst / 'packages', dst / 'index.json', dst / 'index.json.sig', dst / 'README.md',
