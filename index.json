@@ -2,7 +2,7 @@
   "schema": 1,
   "name": "FLYZM2020 的 KoiROSE 插件",
   "description": "",
-  "updatedAt": "2026-12-20T05:54:00.000000Z",
+  "updatedAt": "2026-12-20T06:05:22.261727Z",
   "extensions": [
     {
       "id": "imw.media-station",
@@ -721,6 +721,23 @@
           "platforms": null,
           "publishedAt": "2026-12-14T02:26:04.974712Z",
           "changelog": "改用扩展设置保存点赞名单，兼容旧名单。升级后请核对名单，若旧名单无法读取，请重新勾选并保存。名单不随普通设置导出。"
+        },
+        {
+          "version": "1.1.9",
+          "channel": "stable",
+          "api": "^1.2.0",
+          "url": "https://raw.githubusercontent.com/FLYZM2020/koirose-plugins/main/packages/community.profile-auto-like-1.1.9.rosex",
+          "sha256": "5a2f897f0cabc49867d2c88772331881e242e166ce4db9c2618bd3207b945644",
+          "size": 187836,
+          "permissions": [
+            "room.read",
+            "wire.read",
+            "wire.write"
+          ],
+          "netHosts": [],
+          "platforms": null,
+          "publishedAt": "2026-12-20T06:05:22.262748Z",
+          "changelog": "修复进房未自动点赞（增加 room.entered/轮询兜底、切房重连等待稳定后发送与手动点赞测试），并修复 r2 抓成员漏抓、重复刷新、旧名单覆盖与提示缺失等问题。"
         }
       ]
     },
